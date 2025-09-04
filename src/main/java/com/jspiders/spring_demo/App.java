@@ -1,10 +1,16 @@
 package com.jspiders.spring_demo;
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
 
-/**
- * Hello world!
- */
+import com.jspiders.spring_demo.dto.Product;
+import com.jspiders.spring_demo.dto.Product;
+import com.jspiders.spring_demo.dto.Student;
+
 public class App {
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        	ApplicationContext context=new ClassPathXmlApplicationContext("META-INF/beans.xml");
+        	System.out.println("Ioc created");
+        	System.out.println(context.getBean("student3",Student.class));
+        	System.out.println(context.getBean("product2",Product.class));
     }
 }
